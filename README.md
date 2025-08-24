@@ -1,4 +1,3 @@
-G```markdown
 #  Gold Price Prediction
 
 This project predicts gold prices using **machine learning models**, complete with a dataset (`gld_price_data.csv`) and a Jupyter Notebook (`Gold_Price_prediction.ipynb`) illustrating data preprocessing, exploratory data analysis (EDA), feature engineering, and model training.
